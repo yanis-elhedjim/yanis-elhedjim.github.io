@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio de Yanis El Hedjim – Étudiant en BUT Réseaux & Télécommunications, futur alternant en cybersécurité.">
+  <title>Yanis El Hedjim – Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Formes diagonales en fond -->
+  <div class="bg-shape left"></div>
+  <div class="bg-shape right"></div>
+
+  <main>
+
+    <!-- =============================== ACCUEIL =============================== -->
+    <section id="accueil" class="page home">
+      <!-- Pour mettre une photo : ajoute images/photo.jpg puis remplace la div ci-dessous par
+           <img src="images/photo.jpg" alt="Photo de Yanis El Hedjim" class="photo"> -->
+      <div class="photo">YE</div>
+      <h1>Yanis EL HEDJIM</h1>
+      <p class="welcome"><span class="fr">Bienvenue sur mon portfolio !</span><span class="en">Welcome to my portfolio!</span></p>
+      <p class="role">
+        <span class="fr">Étudiant en BUT Réseaux &amp; Télécommunications · futur alternant en cybersécurité</span>
+        <span class="en">Networks &amp; Telecommunications student · future cybersecurity apprentice</span>
+      </p>
+      <p class="terminal"><span class="prompt">yanis@iut:~$</span> <span id="typed"></span><span class="cursor">_</span></p>
+
+      <div class="socials">
+        <!-- À MODIFIER : ton pseudo GitHub -->
+        <a href="https://github.com/A-COMPLETER" target="_blank" rel="noopener" aria-label="GitHub" class="social">
+          <span class="ico" style="--icon:url('https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg')"></span>
+        </a>
+        <!-- À MODIFIER : ton profil LinkedIn -->
+        <a href="https://www.linkedin.com/in/A-COMPLETER" target="_blank" rel="noopener" aria-label="LinkedIn" class="social">
+          <span class="ico" style="--icon:url('https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linkedin/linkedin-plain.svg')"></span>
+        </a>
+      </div>
+
+      <div class="buttons">
+        <a href="cv.pdf" class="btn" download><span class="fr">Télécharger mon CV</span><span class="en">Download my resume</span></a>
+        <!-- À MODIFIER : adresse de ton site WordPress -->
+        <a href="https://A-COMPLETER.wordpress.com/" class="btn ghost" target="_blank" rel="noopener"><span class="fr">Mon site WordPress</span><span class="en">My WordPress site</span></a>
+      </div>
+    </section>
+
+    <!-- =============================== PARCOURS =============================== -->
+    <section id="parcours" class="page">
+      <h2><span class="fr">Mon Parcours</span><span class="en">My Background</span></h2>
+      <p class="intro">
+        <span class="fr">Un bac scientifique, un passage par la licence de Physique-Chimie, puis une réorientation vers le BUT Réseaux &amp; Télécommunications : je voulais une formation plus concrète, où l'on manipule du vrai matériel. Mon objectif aujourd'hui : la cybersécurité, en alternance dès septembre 2027.</span>
+        <span class="en">A scientific high-school diploma, a few months of Physics-Chemistry at university, then a switch to a Networks &amp; Telecommunications degree: I wanted something hands-on, working with real equipment. My goal now: cybersecurity, as an apprentice from September 2027.</span>
+      </p>
+
+      <!-- Pour ajouter une étape : copie un bloc <div class="step"> ... </div> -->
+      <div class="timeline">
+        <div class="step">
+          <div class="card step-card">
+            <div>
+              <span class="date">2026 – <span class="fr">aujourd'hui</span><span class="en">today</span></span>
+              <h3>IUT de Créteil-Vitry – Vitry-sur-Seine</h3>
+              <p class="sub"><span class="fr">BUT Réseaux &amp; Télécommunications</span><span class="en">Bachelor in Networks &amp; Telecommunications</span></p>
+              <p><span class="fr">Réseaux informatiques, systèmes Linux, programmation Python, électronique et télécoms. Beaucoup de TP sur du matériel Cisco et des projets (SAÉ) qui mélangent plusieurs matières.</span><span class="en">Computer networks, Linux systems, Python programming, electronics and telecoms. Lots of hands-on labs on Cisco equipment and projects combining several subjects.</span></p>
+            </div>
+            <div class="logo">IUT<br><small>UPEC</small></div>
+          </div>
+        </div>
+        <div class="step">
+          <div class="card step-card">
+            <div>
+              <span class="date">2025 – 2026</span>
+              <h3>Université d'Évry Paris-Saclay</h3>
+              <p class="sub"><span class="fr">Licence Physique-Chimie</span><span class="en">Physics-Chemistry degree</span></p>
+              <p><span class="fr">Un semestre qui m'a appris à travailler en autonomie, et qui m'a fait comprendre que je voulais une voie plus appliquée.</span><span class="en">One semester that taught me to work independently and showed me I wanted a more applied path.</span></p>
+            </div>
+            <div class="logo">UEVE</div>
+          </div>
+        </div>
+        <div class="step">
+          <div class="card step-card">
+            <div>
+              <span class="date">2025</span>
+              <h3>Lycée Jules Verne – Cergy</h3>
+              <p class="sub"><span class="fr">Bac général – Maths / Physique-Chimie</span><span class="en">High-school diploma – Maths / Physics-Chemistry</span></p>
+              <p><span class="fr">Des bases solides en raisonnement et en calcul, utiles pour l'adressage IP, le binaire et le traitement du signal.</span><span class="en">Strong foundations in logic and maths, useful for IP addressing, binary and signal processing.</span></p>
+            </div>
+            <div class="logo">JV</div>
+          </div>
+        </div>
+        <div class="step">
+          <div class="card step-card">
+            <div>
+              <span class="date">2021</span>
+              <h3>Pharmacie du Bontemps – Cergy</h3>
+              <p class="sub"><span class="fr">Stage d'observation</span><span class="en">Work-experience internship</span></p>
+              <p><span class="fr">Réception des commandes, mise en rayon, suivi des stocks et accueil des clients. J'y ai appris la rigueur et le contact avec le public.</span><span class="en">Receiving orders, stocking shelves, inventory tracking and customer service. It taught me rigour and how to deal with the public.</span></p>
+            </div>
+            <div class="logo pharma">+</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =============================== COMPÉTENCES =============================== -->
+    <section id="competences" class="page">
+      <h2><span class="fr">Mes Compétences</span><span class="en">My Skills</span></h2>
+
+      <!-- Pour ajouter une compétence : copie un bloc <div class="skill"> ... </div> et change le nom + l'icône -->
+      <div class="skill-group">
+        <h4><span class="fr">Réseaux</span><span class="en">Networking</span></h4>
+        <div class="skills">
+          <div class="skill"><span class="badge"><span class="ico" style="--icon:url('https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/cisco.svg')"></span></span><span>Cisco / Packet Tracer</span></div>
+          <div class="skill"><span class="badge"><span class="ico" style="--icon:url('https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/wireshark.svg')"></span></span><span>Wireshark</span></div>
+          <div class="skill"><span class="badge txt">IPv4</span><span><span class="fr">Adressage &amp; sous-réseaux</span><span class="en">Addressing &amp; subnets</span></span></div>
+          <div class="skill"><span class="badge txt">VLAN</span><span><span class="fr">Notions de VLAN</span><span class="en">VLAN basics</span></span></div>
+        </div>
+      </div>
+
+      <div class="skill-group">
+        <h4><span class="fr">Systèmes</span><span class="en">Systems</span></h4>
+        <div class="skills">
+          <div class="skill"><span class="badge"><span class="ico" style="--icon:url('https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-plain.svg')"></span></span><span>Linux</span></div>
+          <div class="skill"><span class="badge"><span class="ico" style="--icon:url('https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/bash/bash-plain.svg')"></span></span><span><span class="fr">Ligne de commande</span><span class="en">Command line</span></span></div>
+          <div class="skill"><span class="badge"><span class="ico" style="--icon:url('https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/windows11/windows11-original.svg')"></span></span><span>Windows 11</span></div>
+        </div>
+      </div>
+
+      <div class="skill-group">
+        <h4><span class="fr">Programmation &amp; outils</span><span class="en">Programming &amp; tools</span></h4>
+        <div class="skills">
+          <div class="skill"><span class="badge"><span class="ico" style="--icon:url('https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-plain.svg')"></span></span><span>Python</span></div>
+          <div class="skill"><span class="badge"><span class="ico" style="--icon:url('https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-plain.svg')"></span></span><span>HTML</span></div>
+          <div class="skill"><span class="badge"><span class="ico" style="--icon:url('https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-plain.svg')"></span></span><span>CSS</span></div>
+          <div class="skill"><span class="badge"><span class="ico" style="--icon:url('https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-plain.svg')"></span></span><span>Git / GitHub</span></div>
+          <div class="skill"><span class="badge"><span class="ico" style="--icon:url('https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/wordpress/wordpress-plain.svg')"></span></span><span>WordPress</span></div>
+          <div class="skill"><span class="badge"><span class="ico" style="--icon:url('https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-plain.svg')"></span></span><span>VS Code</span></div>
+        </div>
+      </div>
+
+      <div class="extra">
+        <div class="card mini">
+          <h4>Certification</h4>
+          <p>Cisco Networking Academy – CCNA : Introduction to Networks <em><span class="fr">(en cours)</span><span class="en">(in progress)</span></em></p>
+        </div>
+        <div class="card mini">
+          <h4><span class="fr">Langues</span><span class="en">Languages</span></h4>
+          <p><span class="fr">Français : langue maternelle<br>Anglais : B2</span><span class="en">French: native<br>English: B2 (upper-intermediate)</span></p>
+        </div>
+        <div class="card mini">
+          <h4><span class="fr">Qualités</span><span class="en">Soft skills</span></h4>
+          <p><span class="fr">Sérieux · Curieux · Persévérant · Esprit d'équipe</span><span class="en">Reliable · Curious · Persistent · Team player</span></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- =============================== PROJETS =============================== -->
+    <section id="projets" class="page">
+      <h2><span class="fr">Mes Projets</span><span class="en">My Projects</span></h2>
+      <p class="intro"><span class="fr">Les projets (SAÉ) réalisés pendant ma première année de BUT.</span><span class="en">Projects carried out during my first year of the degree.</span></p>
+
+      <!-- Pour ajouter un projet : copie un bloc <article class="card project"> ... </article> -->
+      <div class="projects">
+        <article class="card project">
+          <span class="tag">SAÉ 1.1</span>
+          <h3><span class="fr">Hygiène informatique</span><span class="en">Cyber hygiene</span></h3>
+          <p><span class="fr">Sensibilisation aux bonnes pratiques de cybersécurité : mots de passe, double authentification, mises à jour, sauvegardes et phishing.</span><span class="en">Raising awareness of good security practices: passwords, two-factor authentication, updates, backups and phishing.</span></p>
+          <div class="chips"><span>Cybersécurité</span><span>Sensibilisation</span></div>
+        </article>
+        <article class="card project">
+          <span class="tag">SAÉ 1.2</span>
+          <h3><span class="fr">Mon premier réseau local</span><span class="en">My first local network</span></h3>
+          <p><span class="fr">Câblage, adressage IP des machines, configuration de base d'un switch Cisco et tests de connectivité entre les postes.</span><span class="en">Cabling, IP addressing, basic Cisco switch configuration and connectivity tests between hosts.</span></p>
+          <div class="chips"><span>Cisco</span><span>IPv4</span><span>Ping</span></div>
+        </article>
+        <article class="card project">
+          <span class="tag">CCNA</span>
+          <h3><span class="fr">Labs Packet Tracer</span><span class="en">Packet Tracer labs</span></h3>
+          <p><span class="fr">Exercices du cours Cisco « Introduction to Networks » : simulation de réseaux, configuration de switchs et de routeurs, dépannage.</span><span class="en">Labs from the Cisco "Introduction to Networks" course: network simulation, switch and router configuration, troubleshooting.</span></p>
+          <div class="chips"><span>Packet Tracer</span><span>Routage</span></div>
+        </article>
+        <article class="card project">
+          <span class="tag">SAÉ 1.4</span>
+          <h3><span class="fr">Ce portfolio</span><span class="en">This portfolio</span></h3>
+          <p><span class="fr">Page codée en HTML, CSS et JavaScript, hébergée sur GitHub Pages, accompagnée d'un site WordPress et d'une vidéo de présentation.</span><span class="en">Page coded in HTML, CSS and JavaScript, hosted on GitHub Pages, along with a WordPress site and a video presentation.</span></p>
+          <div class="chips"><span>HTML/CSS</span><span>GitHub Pages</span><span>WordPress</span></div>
+        </article>
+      </div>
+    </section>
+
+    <!-- =============================== PROFIL =============================== -->
+    <section id="profil" class="page">
+      <h2><span class="fr">Mon Profil</span><span class="en">About Me</span></h2>
+      <div class="profile">
+        <div class="card">
+          <h3><span class="fr">Projet professionnel</span><span class="en">Career goal</span></h3>
+          <p><span class="fr">Ce qui m'attire, c'est la cybersécurité : comprendre comment fonctionnent les attaques et comment protéger un réseau. Je veux suivre le parcours Cybersécurité du BUT <strong>en alternance dès septembre 2027</strong>, puis travailler dans la sécurité des systèmes d'information.</span><span class="en">What drives me is cybersecurity: understanding how attacks work and how to protect a network. I want to follow the Cybersecurity track of my degree <strong>as an apprentice from September 2027</strong>, then work in information security.</span></p>
+          <p class="looking"><span class="fr">🔎 Je recherche une entreprise pour mon alternance.</span><span class="en">🔎 I am looking for a company for my apprenticeship.</span></p>
+        </div>
+        <div class="card">
+          <h3><span class="fr">Centres d'intérêt</span><span class="en">Interests</span></h3>
+          <ul class="interests">
+            <li><strong>Street workout</strong><span class="fr">De la discipline et de la régularité : on progresse séance après séance, sans raccourci.</span><span class="en">Discipline and consistency: you improve session after session, no shortcuts.</span></li>
+            <li><strong><span class="fr">Veille cyber</span><span class="en">Cyber news</span></strong><span class="fr">Je suis l'actualité de la cybersécurité : failles, attaques, alertes du CERT-FR.</span><span class="en">I follow security news: vulnerabilities, attacks, CERT-FR alerts.</span></li>
+            <li><strong><span class="fr">Cinéma &amp; jeux vidéo</span><span class="en">Movies &amp; video games</span></strong><span class="fr">Ce qui m'a donné envie de comprendre comment fonctionnent les ordinateurs.</span><span class="en">What made me curious about how computers work.</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- =============================== CONTACT =============================== -->
+    <section id="contact" class="page contact">
+      <h2><span class="fr">Contactez-moi !</span><span class="en">Contact me!</span></h2>
+      <!-- À VÉRIFIER : orthographe de l'adresse mail -->
+      <p class="mail">Email : <a href="mailto:yaniseldhedjim95@gmail.com">yaniseldhedjim95@gmail.com</a></p>
+      <p class="mail">LinkedIn : <a href="https://www.linkedin.com/in/A-COMPLETER" target="_blank" rel="noopener">Yanis El Hedjim</a></p>
+
+      <div class="card tools">
+        <h4><span class="fr">Outils de ma formation</span><span class="en">Tools I use at school</span></h4>
+        <div class="tool-links">
+          <a href="https://ent.u-pec.fr/" target="_blank" rel="noopener">ENT UPEC</a>
+          <a href="https://eprel.u-pec.fr/" target="_blank" rel="noopener">EPREL</a>
+          <!-- À MODIFIER : lien de l'emploi du temps -->
+          <a href="#" target="_blank" rel="noopener"><span class="fr">Emploi du temps</span><span class="en">Timetable</span></a>
+          <a href="https://www.netacad.com/" target="_blank" rel="noopener">Cisco NetAcad</a>
+        </div>
+      </div>
+      <p class="foot">© 2026 Yanis El Hedjim · SAÉ 1.4 « Se présenter sur Internet »</p>
+    </section>
+
+  </main>
+
+  <!-- =============================== MENU DOCK =============================== -->
+  <nav class="dock">
+    <a href="#accueil" data-fr="Accueil" data-en="Home" aria-label="Accueil">
+      <svg viewBox="0 0 24 24"><path d="M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6h-6v6H4a1 1 0 0 1-1-1z"/></svg>
+    </a>
+    <a href="#parcours" data-fr="Parcours" data-en="Background" aria-label="Parcours">
+      <svg viewBox="0 0 24 24"><path d="M14 3H6a1 1 0 0 0-1 1v16a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V8z"/><path d="M14 3v5h5M9 13h6M9 17h6M9 9h2"/></svg>
+    </a>
+    <a href="#competences" data-fr="Compétences" data-en="Skills" aria-label="Compétences">
+      <svg viewBox="0 0 24 24"><path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11v5c0 1.5 2.7 3 6 3s6-1.5 6-3v-5M22 9v6"/></svg>
+    </a>
+    <a href="#projets" data-fr="Projets" data-en="Projects" aria-label="Projets">
+      <svg viewBox="0 0 24 24"><path d="M12 2 3 7v10l9 5 9-5V7z"/><path d="M3 7l9 5 9-5M12 12v10"/></svg>
+    </a>
+    <a href="#profil" data-fr="Profil" data-en="About" aria-label="Profil">
+      <svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-7 8-7s8 3 8 7"/></svg>
+    </a>
+    <a href="#contact" data-fr="Contact" data-en="Contact" aria-label="Contact">
+      <svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+    </a>
+    <span class="sep"></span>
+    <button id="lang" type="button" aria-label="Changer de langue">EN</button>
+  </nav>
+
+  <script src="script.js"></script>
+</body>
+</html>
